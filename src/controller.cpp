@@ -9,6 +9,7 @@
 #include <stdexcept>
 #include <utility>
 
+// Comment-only source change for the isolated Robot CI v2 build check.
 namespace go2 {
 namespace {
 enum class HistoryOrder { kOldestFirst, kNewestFirst };
